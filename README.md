@@ -11,6 +11,7 @@
 ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge&logo=delta&logoColor=white)
 ![Azure SQL](https://img.shields.io/badge/Azure_SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Unity Catalog](https://img.shields.io/badge/Unity_Catalog-1B3139?style=for-the-badge&logo=databricks&logoColor=white)
 
 `Full Load` ✦ `Incremental Load` ✦ `Watermarking` ✦ `Medallion Architecture` ✦ `SCD Type-1` ✦ `Star Schema` ✦ `Unity Catalog`
 
